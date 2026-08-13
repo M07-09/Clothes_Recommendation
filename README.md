@@ -1,4 +1,4 @@
-# Clothes_Recommendation
+# Clothes_Recommendation 
 
 An interactive Python application that uses a Machine Learning model (Decision Tree Classifier) to suggest suitable clothing items based on user preferences such as Color, Weather, Mood, and Occasion.
 
