@@ -1,0 +1,67 @@
+Serial_ID,Item_name,Color,Item_category,Weather,Mood,Occasion
+1,Heavy jacket,Brown,Jacket(Winter),Cold,Calm,Work
+2,Sweater,Gray,Sweater(Winter),Cold,Calm,University
+3,Sweater,Navy,Sweater(Winter),Cold,Happy,University
+4,Coat,Black,Coat(Winter),Cold,Confident,Work
+5,Hoodie,Gray,Hoodie(Winter),Cold,Energetic,GYM
+6,Tracksuit,Black,Sport Pants(Winter),Cold,Energetic,GYM
+7,Heavy jacket,Black,Jacket(Winter),Cold,Happy,Walking
+8,Heavy jacket,Green,Jacket(Winter),Cold,Energetic,Football
+9,Coat,Beige,Coat(Winter),Cold,Happy,Party
+10,Sweater,Red,Sweater(Winter),Cold,Happy,Party
+11,Heavy jacket,Black,Jacket(Winter),Cold,Calm,Walking
+12,Pants,Blue,Pants(all),Mild,Calm,University
+13,Sport Pants,Blue,Sport Pants(Summer),Hot,Energetic,GYM
+14,Jeans,Blue,Jeans(all),Mild,Happy,University
+15,Suit,Ivory,Suit(all),Hot,Confident,Wedding
+16,Suit,Ivory,Suit(all),Cold,Confident,Wedding
+17,Suit,Ivory,Suit(all),Mild,Confident,Wedding
+18,Shoes,White,Shoes(all),Hot,Happy,GYM
+19,Shoes,White,Shoes(all),Hot,Happy,University
+20,Shirts,Navy,Shirts(Summer),Hot,Energetic,Football
+21,Shorts,Black,Shorts(Summer),Hot,Energetic,Football
+22,T-shirt,White,T-shirt(Summer),Hot,Calm,Walking
+23,T-shirt,Blue,T-shirt(Summer),Hot,Happy,Walking
+24,T-shirt,Black,T-shirt(Summer),Hot,Happy,University
+25,Shorts,Navy,Shorts(Summer),Hot,Energetic,GYM
+26,Sport Pants,Black,Sport Pants(Summer),Hot,Energetic,GYM
+27,Shirts,White,Shirts(Summer),Hot,Confident,Work
+28,Shirts,Blue,Shirts(Summer),Hot,Calm,Work
+29,Suit,Black,Suit(all),Cold,Confident,Party
+30,Suit,Navy,Suit(all),Mild,Confident,Party
+31,Jeans,Blue,Jeans(all),Mild,Calm,Walking
+32,Jeans,Black,Jeans(all),Mild,Happy,Walking
+33,Pants,Beige,Pants(all),Mild,Calm,Work
+34,Pants,Gray,Pants(all),Mild,Confident,Work
+35,Sweater,Green,Sweater(Winter),Cold,Calm,University
+36,Heavy jacket,Navy,Jacket(Winter),Cold,Calm,Walking
+37,Hoodie,Black,Hoodie(Winter),Cold,Energetic,Football
+38,Tracksuit,Navy,Sport Pants(Winter),Cold,Energetic,Football
+39,T-shirt,Green,T-shirt(Summer),Hot,Calm,University
+40,Shoes,Black,Shoes(all),Mild,Happy,University
+41,Shoes,White,Shoes(all),Hot,Energetic,GYM
+42,Sport Pants,Gray,Sport Pants(Summer),Hot,Energetic,GYM
+43,Suit,Ivory,Suit(all),Hot,Confident,Wedding
+44,Suit,White,Suit(all),Mild,Confident,Wedding
+45,Suit,Ivory,Suit(all),Cold,Confident,Wedding
+46,Shirts,Red,Shirts(Summer),Hot,Energetic,Football
+47,Shorts,White,Shorts(Summer),Hot,Energetic,Football
+48,Shorts,Blue,Shorts(Summer),Hot,Happy,Walking
+49,T-shirt,Red,T-shirt(Summer),Hot,Happy,Party
+50,Shirts,Black,Shirts(Summer),Hot,Confident,Party
+51,Pants,Blue,Pants(all),Mild,Calm,University
+52,Jeans,Blue,Jeans(all),Mild,Happy,University
+53,Sweater,Beige,Sweater(Winter),Cold,Calm,Work
+54,Coat,Gray,Coat(Winter),Cold,Confident,Work
+55,Heavy jacket,Black,Jacket(Winter),Cold,Happy,Walking
+56,Hoodie,Navy,Hoodie(Winter),Cold,Energetic,GYM
+57,T-shirt,White,T-shirt(Summer),Hot,Calm,Walking
+58,Sport Pants,Blue,Sport Pants(Summer),Hot,Energetic,GYM
+59,Shoes,White,Shoes(all),Hot,Happy,University
+60,Shirts,Navy,Shirts(Summer),Hot,Energetic,Football
+61,Shorts,Black,Shorts(Summer),Hot,Energetic,Football
+62,Pants,Gray,Pants(all),Mild,Confident,University
+63,Jeans,Black,Jeans(all),Mild,Calm,Walking
+64,Suit,Navy,Suit(all),Cold,Confident,Party
+65,Coat,Black,Coat(Winter),Cold,Happy,Party
+66,Sweater,Navy,Sweater(Winter),Cold,Happy,University
